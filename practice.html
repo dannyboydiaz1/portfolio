@@ -1,0 +1,61 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Title</title>
+</head>
+<body>
+    
+    <button type="button" onclick="action(20)">Click me!</button>
+
+
+
+    <script>
+        // function action(num){
+        //     alert("clicked" + num);
+        //     return "";
+        // }
+
+     
+        console.log("calling the action function"+action(5));
+    </script>
+
+
+</body>
+</html> -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Title</title>
+    <style>
+        .clazz{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    
+    <button type="button" onclick="tryme()">Click me</button>
+
+    <script>
+        function tryme(){
+            alert("clicked triggered");
+        }
+        var obj = document.firstElementChild.lastElementChild.firstElementChild;
+        obj.classList.add("clazz");
+        //obj.disabled = true;
+        obbj.click();
+
+    </script>
+  
+
+</body>
+</html>
+
